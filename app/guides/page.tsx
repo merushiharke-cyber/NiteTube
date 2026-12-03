@@ -1,0 +1,3 @@
+import Link from 'next/link';import {guides} from '@/lib/tools';
+export const metadata={title:'Media Guides',description:'Practical guides for image, video and subtitle workflows.'};
+export default function Guides(){return <main className="page-wrap"><div className="eyebrow">Learn & improve</div><h1>Media guides</h1><p className="muted">Straightforward answers to common media problems.</p><div className="guide-grid">{guides.map(g=><Link className="guide-card" href={`/guides/${g.slug}`} key={g.slug}><h3>{g.title}</h3><p className="muted">{g.description}</p><span style={{color:'#8db7ff'}}>Read guide →</span></Link>)}</div></main>}

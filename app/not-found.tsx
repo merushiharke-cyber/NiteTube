@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function NotFound(){return <main className="page-wrap"><div className="eyebrow">404 · Not found</div><h1>That tool isn't here.</h1><p className="muted">Return to the tool library to find what you need.</p><Link className="primary" href="/">Browse tools</Link></main>}
